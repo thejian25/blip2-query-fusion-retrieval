@@ -1,0 +1,12 @@
+{
+  "image": "images/example.jpg",
+  "query": "woman red bicycle",
+  "text_input": [
+    "A woman sits beside a red bicycle.",
+    "A red folding bike is parked near a bench.",
+    "The bicycle appears to the left of the seated person.",
+    "Green plants surround the urban seating area.",
+    "The scene is outdoors under natural light."
+  ],
+  "image_id": 1001
+}
